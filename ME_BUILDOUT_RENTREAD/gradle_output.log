@@ -1,0 +1,78 @@
+Starting a Gradle Daemon, 2 stopped Daemons could not be reused, use --status for details
+> Task :compileJava UP-TO-DATE
+> Task :processResources UP-TO-DATE
+> Task :classes UP-TO-DATE
+> Task :resolveMainClassName UP-TO-DATE
+
+> Task :bootRun
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.4.1)
+
+2025-11-27T23:04:53.105+05:30  INFO 12472 --- [rent_read] [  restartedMain] com.crio.rent_read.RentReadApplication   : Starting RentReadApplication using Java 17.0.7 with PID 12472 (/tmp/gradle_builds/rent_read/rent_read/classes/java/main started by crio-user in /home/crio-user/workspace/bishtjkaran-ME_BUILDOUT_RENTREAD)
+2025-11-27T23:04:53.113+05:30  INFO 12472 --- [rent_read] [  restartedMain] com.crio.rent_read.RentReadApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-11-27T23:04:53.221+05:30  INFO 12472 --- [rent_read] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-11-27T23:04:53.221+05:30  INFO 12472 --- [rent_read] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-11-27T23:04:54.397+05:30  INFO 12472 --- [rent_read] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-27T23:04:54.475+05:30  INFO 12472 --- [rent_read] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 68 ms. Found 3 JPA repository interfaces.
+2025-11-27T23:04:55.247+05:30  INFO 12472 --- [rent_read] [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2025-11-27T23:04:55.264+05:30  INFO 12472 --- [rent_read] [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-27T23:04:55.264+05:30  INFO 12472 --- [rent_read] [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.34]
+2025-11-27T23:04:55.311+05:30  INFO 12472 --- [rent_read] [  restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-11-27T23:04:55.313+05:30  INFO 12472 --- [rent_read] [  restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2090 ms
+2025-11-27T23:04:55.531+05:30  INFO 12472 --- [rent_read] [  restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-27T23:04:55.593+05:30  INFO 12472 --- [rent_read] [  restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.4.Final
+2025-11-27T23:04:55.628+05:30  INFO 12472 --- [rent_read] [  restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-11-27T23:04:55.929+05:30  INFO 12472 --- [rent_read] [  restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-27T23:04:55.973+05:30  INFO 12472 --- [rent_read] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-11-27T23:04:56.338+05:30  INFO 12472 --- [rent_read] [  restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5eee8793
+2025-11-27T23:04:56.340+05:30  INFO 12472 --- [rent_read] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-11-27T23:04:56.402+05:30  WARN 12472 --- [rent_read] [  restartedMain] org.hibernate.dialect.Dialect            : HHH000511: The 5.7.42 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly. The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2025-11-27T23:04:56.431+05:30  INFO 12472 --- [rent_read] [  restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 5.7.42
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-11-27T23:04:57.617+05:30  INFO 12472 --- [rent_read] [  restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-27T23:04:57.882+05:30  INFO 12472 --- [rent_read] [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-27T23:04:58.537+05:30  WARN 12472 --- [rent_read] [  restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-27T23:04:58.586+05:30  INFO 12472 --- [rent_read] [  restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
+2025-11-27T23:04:59.336+05:30  INFO 12472 --- [rent_read] [  restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-11-27T23:04:59.384+05:30  INFO 12472 --- [rent_read] [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2025-11-27T23:04:59.406+05:30  INFO 12472 --- [rent_read] [  restartedMain] com.crio.rent_read.RentReadApplication   : Started RentReadApplication in 6.895 seconds (process running for 7.578)
+2025-11-27T23:04:59.953+05:30  INFO 12472 --- [rent_read] [nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-27T23:04:59.953+05:30  INFO 12472 --- [rent_read] [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-11-27T23:04:59.956+05:30  INFO 12472 --- [rent_read] [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2025-11-27T23:05:00.531+05:30  INFO 12472 --- [rent_read] [nio-8081-exec-1] c.c.r.service.impl.AuthServiceImpl       : User registered: admin.test.1764264899887@example.com
+2025-11-27T23:05:00.711+05:30  INFO 12472 --- [rent_read] [nio-8081-exec-3] c.c.r.service.impl.AuthServiceImpl       : User logged in: admin.test.1764264899887@example.com
+2025-11-27T23:05:00.855+05:30  INFO 12472 --- [rent_read] [nio-8081-exec-5] c.c.r.service.impl.AuthServiceImpl       : User registered: user.test.1764264900716@example.com
+2025-11-27T23:05:00.986+05:30  INFO 12472 --- [rent_read] [nio-8081-exec-6] c.c.r.service.impl.AuthServiceImpl       : User logged in: user.test.1764264900716@example.com
+2025-11-27T23:05:01.376+05:30  INFO 12472 --- [rent_read] [nio-8081-exec-8] c.c.r.service.impl.BookServiceImpl       : Book created: Test Book 1764264900990.2896-1 (id=1)
+2025-11-27T23:05:01.839+05:30  INFO 12472 --- [rent_read] [io-8081-exec-10] c.c.r.service.impl.BookServiceImpl       : Book created: Test Book 1764264901385.0134-2 (id=2)
+2025-11-27T23:05:02.136+05:30  INFO 12472 --- [rent_read] [nio-8081-exec-3] c.c.r.service.impl.BookServiceImpl       : Book created: Test Book 1764264901845.985-3 (id=3)
+2025-11-27T23:05:02.363+05:30  INFO 12472 --- [rent_read] [nio-8081-exec-4] c.c.r.service.impl.BookServiceImpl       : Book created: Test Book 1764264902140.86 (id=4)
+2025-11-27T23:05:03.053+05:30  INFO 12472 --- [rent_read] [nio-8081-exec-4] c.c.r.service.impl.BookServiceImpl       : Book deleted: id=4
+2025-11-27T23:05:03.200+05:30  INFO 12472 --- [rent_read] [nio-8081-exec-2] c.c.r.service.impl.BookServiceImpl       : Book created: Test Book 1764264903057.4324-1 (id=5)
+2025-11-27T23:05:03.354+05:30  INFO 12472 --- [rent_read] [nio-8081-exec-7] c.c.r.service.impl.BookServiceImpl       : Book created: Test Book 1764264903205.063-2 (id=6)
+2025-11-27T23:05:03.505+05:30  INFO 12472 --- [rent_read] [nio-8081-exec-7] c.c.r.service.impl.BookServiceImpl       : Book created: Test Book 1764264903358.2893-3 (id=7)
+2025-11-27T23:05:03.656+05:30  INFO 12472 --- [rent_read] [io-8081-exec-10] c.c.r.service.impl.BookServiceImpl       : Book created: Test Book 1764264903 (id=8)
+2025-11-27T23:05:03.818+05:30  INFO 12472 --- [rent_read] [nio-8081-exec-3] c.c.r.service.impl.BookServiceImpl       : Book updated: Updated 903 (id=8)
+2025-11-27T23:05:03.978+05:30 ERROR 12472 --- [rent_read] [nio-8081-exec-5] c.c.r.exception.GlobalExceptionHandler   : AccessDenied: Access Denied
+2025-11-27T23:05:03.988+05:30  WARN 12472 --- [rent_read] [nio-8081-exec-5] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.security.authorization.AuthorizationDeniedException: Access Denied]
+2025-11-27T23:05:04.137+05:30 ERROR 12472 --- [rent_read] [nio-8081-exec-2] c.c.r.exception.GlobalExceptionHandler   : AccessDenied: Access Denied
+2025-11-27T23:05:04.139+05:30  WARN 12472 --- [rent_read] [nio-8081-exec-2] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.security.authorization.AuthorizationDeniedException: Access Denied]
+2025-11-27T23:05:04.286+05:30 ERROR 12472 --- [rent_read] [nio-8081-exec-8] c.c.r.exception.GlobalExceptionHandler   : AccessDenied: Access Denied
+2025-11-27T23:05:04.288+05:30  WARN 12472 --- [rent_read] [nio-8081-exec-8] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.security.authorization.AuthorizationDeniedException: Access Denied]
+2025-11-27T23:05:04.507+05:30  INFO 12472 --- [rent_read] [nio-8081-exec-9] c.c.r.service.impl.RentalServiceImpl     : User user.test.1764264900716@example.com rented book Test Book 1764264900990.2896-1 (rental id=1)
+2025-11-27T23:05:04.689+05:30  INFO 12472 --- [rent_read] [nio-8081-exec-1] c.c.r.service.impl.RentalServiceImpl     : User user.test.1764264900716@example.com rented book Test Book 1764264901385.0134-2 (rental id=2)
+2025-11-27T23:05:04.846+05:30 ERROR 12472 --- [rent_read] [nio-8081-exec-3] c.c.r.exception.GlobalExceptionHandler   : BadRequest: User has already reached maximum book rental limit!
+2025-11-27T23:05:04.849+05:30  WARN 12472 --- [rent_read] [nio-8081-exec-3] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.crio.rent_read.exception.BadRequestException: User has already reached maximum book rental limit!]
